@@ -1,0 +1,141 @@
+Coluna,ID,ValorOriginal
+berco,1,101
+berco,2,501
+berco,3,ALAMOA 1
+berco,4,ALAMOA 2
+berco,5,BELM201
+berco,6,Berço 142
+berco,7,Berço 7
+berco,8,Cais Comercial
+berco,9,Cais de Múltiplos Usos - Berço - Leste
+berco,10,Externo
+berco,11,GUAM-QB
+berco,12,Monobóia
+berco,13,POF 3
+berco,14,PP-1
+berco,15,PP-2
+berco,16,PP-4
+berco,17,Pier - Berço Sul
+berco,18,Pier de Granéis Líquidos 2 - Berço Oeste
+berco,19,Pier de Granéis Líquidos 3 - A
+berco,20,Quadro de Bóias
+berco,21,T1
+cdmercadoria,1,2501
+cdmercadoria,2,2606
+cdmercadoria,3,2709
+cdmercadoria,4,2710
+cdmercadoria,5,9998
+cdmercadoria,6,CA01
+cdtup,1,BRAM011
+cdtup,2,BRARE
+cdtup,3,BRBA003
+cdtup,4,BRBEL
+cdtup,5,BRCDO
+cdtup,6,BRES008
+cdtup,7,BRMCZ
+cdtup,8,BRPA001
+cdtup,9,BRPNG
+cdtup,10,BRRIG
+cdtup,11,BRRN001
+cdtup,12,BRSE002
+cdtup,13,BRSSZ
+cdtup,14,BRSUA
+cdtup,15,BRVDC
+destino,1,BRAM011
+destino,2,BRARB
+destino,3,BRARE
+destino,4,BRBA003
+destino,5,BRBEL
+destino,6,BRCDO
+destino,7,BRIQI
+destino,8,BRPNG
+destino,9,BRRIG
+destino,10,BRRN001
+destino,11,BRSE002
+destino,12,BRSUA
+destino,13,BRVDC
+destino,14,IEAUG
+destino,15,n/a
+mes,1,abr
+mes,2,ago
+mes,3,dez
+mes,4,fev
+mes,5,jan
+mes,6,jul
+mes,7,jun
+mes,8,mai
+mes,9,mar
+mes,10,nov
+mes,11,out
+mes,12,set
+nacionalidadearmador,1,0
+nacionalidadearmador,2,1
+nacionalidadearmador,3,2
+naturezacarga,1,Carga Geral
+naturezacarga,2,Granel Líquido e Gasoso
+naturezacarga,3,Granel Sólido
+origem,1,BR901
+origem,2,BRARB
+origem,3,BRBA003
+origem,4,BRBEL
+origem,5,BRES008
+origem,6,BRFOR
+origem,7,BRIQI
+origem,8,BRMAO
+origem,9,BRMCZ
+origem,10,BRNAT
+origem,11,BRPA001
+origem,12,BRPNG
+origem,13,BRRIG
+origem,14,BRRN001
+origem,15,BRSAL
+origem,16,BRSE002
+origem,17,BRSSA
+origem,18,BRSSZ
+origem,19,BRSUA
+origem,20,BRVDC
+origem,21,n/a
+portoatracacao,1,Areia Branca
+portoatracacao,2,Belém
+portoatracacao,3,Cabedelo
+portoatracacao,4,Maceió
+portoatracacao,5,Paranaguá
+portoatracacao,6,Rio Grande
+portoatracacao,7,Santos
+portoatracacao,8,Suape
+portoatracacao,9,Terminal Aquaviário de Aracaju
+portoatracacao,10,Terminal Aquaviário de Guamaré
+portoatracacao,11,Terminal Aquaviário de Madre de Deus
+portoatracacao,12,Terminal Aquaviário de Manaus
+portoatracacao,13,Terminal Aquaviário do Norte Capixaba
+portoatracacao,14,Terminal Trombetas
+portoatracacao,15,Vila do Conde
+sentido,1,Desembarcados
+sentido,2,Embarcados
+sentido,3,Não Informado
+terminal,1,Cais Comercial de Atracação de Barcaças
+terminal,2,Cais Público
+terminal,3,Cais Público - Alamoa
+terminal,4,Cais de Múltiplos Usos - CMU
+terminal,5,Cais de Uso da CODERN
+terminal,6,PIER DA PETROBRAS
+terminal,7,Píer Público
+terminal,8,Píer de Graneis Líquidos 2
+terminal,9,Píer de Graneis Líquidos 3A
+terminal,10,Terminal Aquaviário de Aracaju
+terminal,11,Terminal Aquaviário de Guamaré
+terminal,12,Terminal Aquaviário de Madre de Deus
+terminal,13,Terminal Aquaviário de Manaus
+terminal,14,Terminal Aquaviário do Norte Capixaba
+terminal,15,Terminal Trombetas
+terminal,16,Terminal de Granel Líquido
+terminal,17,Terminal de Granéis Líquidos
+terminal,18,Terminal de Miramar
+terminal,19,Terminal de Múltiplo Uso -1
+tiponavegacaoatracacao,1,Apoio Portuário
+tiponavegacaoatracacao,2,Cabotagem
+tiponavegacaoatracacao,3,Interior
+tiponavegacaoatracacao,4,Longo Curso
+tipooperacao,1,Apoio
+tipooperacao,2,Marinha
+tipooperacao,3,Movimentação da Carga

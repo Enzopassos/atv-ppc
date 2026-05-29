@@ -1,0 +1,10 @@
+Coluna,n,media,mediana,variancia,desvio_padrao,iqr,q1,q3,minimo,maximo
+pesocarga_cntr,1000,0,0,0,0,0,0,0,0,0
+pesocargabruta,1000,2010.21,1238,1.80606e+07,4249.78,764.5,833.5,1598,0,53540
+qtcarga,1000,0,0,0,0,0,0,0,0,0
+tatracado,1000,7.758,5,109.033,10.4419,4,3,7,0,86
+tesperaatracacao,1000,9.652,4,282.553,16.8093,12,0,12,0,204
+tesperacainicioop,1000,0.443,0,2.0468,1.4306,0,0,0,0,18
+tesperadesatracacao,1000,0.296,0,2.2564,1.5021,0,0,0,0,25
+testadia,1000,18.135,10,526.405,22.9435,15,6,21,0,328
+toperacao,1000,6.736,4,93.6023,9.6748,3,3,6,0,168
